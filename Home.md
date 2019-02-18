@@ -1,0 +1,2 @@
+Bunny killer is a VR prototype game made using Unity, C# and Virtual Reality Toolkit asset. 
+Main goal of the prototype was to get familiar with using Virtual Reality Toolkit. Game goal is to combine different kind of game assets (eg. baseball bat and barbed wire to make lucielle) and smash bunnies with the weapons created. Bunnies tries to get to carrots to eat them and you have to smash them with the weapons created. 
